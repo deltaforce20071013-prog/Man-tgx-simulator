@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAN TGX 2020 Simulator</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <section class="hud">
+    <div class="brand">MAN TGX <small>2020 SIMULATOR</small></div>
+    <div class="stats"><span id="speed">0</span> <small>KM/H</small><span id="gear">N</span></div>
+    <div class="mirrors">
+      <div class="mirror"><label>LEFT MIRROR</label><canvas id="leftMirror"></canvas></div>
+      <div class="mirror"><label>RIGHT MIRROR</label><canvas id="rightMirror"></canvas></div>
+      <div class="mirror blind"><label>LEFT BLIND SPOT</label><canvas id="leftBlind"></canvas></div>
+      <div class="mirror blind"><label>RIGHT BLIND SPOT</label><canvas id="rightBlind"></canvas></div>
+    </div>
+    <div class="help">W / ↑ gaz · S / ↓ tormoz · A / D burilish · C kamera · SPACE qo‘l tormozi</div>
+    <div id="status">Model yuklanmoqda...</div>
+  </section>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
